@@ -1,0 +1,15 @@
+inputs:
+  marker:
+    type: string
+outputs:
+  echoed:
+    type: string
+    reference: ${stub_tool.output}
+nodes:
+- name: stub_tool
+  type: python
+  source:
+    type: code
+    path: stub_tool.py
+  inputs:
+    marker: ${inputs.marker}
